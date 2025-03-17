@@ -9,7 +9,7 @@ WOL-Manager follows a Model-View-Controller (MVC) architecture pattern using Fla
                                               [Network Interface]
                                                      |
                                                      v
-                                           [WoL Target Devices]
+                                             [WoL Target Devices]
 ```
 
 ### Core Technologies
