@@ -1,0 +1,144 @@
+### End User Guide
+
+#### Logging In
+
+1. Navigate to the WOL-Manager URL in your web browser
+2. Enter your username and password
+3. Click the "Sign In" button
+
+#### Managing Hosts
+
+**Adding a Host**:
+1. Navigate to "Hosts" > "Add Host"
+2. Enter the required information:
+   - Name: A descriptive name for the device
+   - MAC Address: The physical address (format: XX:XX:XX:XX:XX:XX)
+   - IP Address (optional): The device's IP address
+   - Description (optional): Additional notes about the device
+   - Visible to Roles: Select which roles can view this host
+3. Click "Save" to add the host
+
+**Editing a Host**:
+1. Find the host in your dashboard or hosts list
+2. Click the "Edit" icon
+3. Update the information as needed
+4. Click "Save"
+
+**Deleting a Host**:
+1. Find the host in your dashboard or hosts list
+2. Click the "Delete" icon
+3. Confirm the deletion
+
+#### Waking Devices
+
+1. Find the host you want to wake
+2. Click the "Wake" button
+3. Confirm the action if prompted
+4. The system will send a magic packet to the device
+5. A confirmation message will appear
+
+#### Theme Switching
+
+1. Click the theme toggle button in the navigation bar
+2. The icon shows a sun when in dark mode (click to switch to light)
+3. The icon shows a moon when in light mode (click to switch to dark)
+4. Your preference is saved in your browser
+
+### Administrator Guide
+
+#### Initial Setup
+
+After installation, use the default admin account:
+- Username: `WOLadmin`
+- Password: `Manager`
+
+**Important**: Change the default password immediately after first login.
+
+#### User Management
+
+**Creating Users**:
+1. Navigate to "Admin" > "Users"
+2. Click "Add User"
+3. Enter the required information:
+   - Username
+   - Email
+   - Password
+   - Role(s)
+4. Click "Create User"
+
+**Editing Users**:
+1. Navigate to "Admin" > "Users"
+2. Find the user and click "Edit"
+3. Update the information as needed
+4. Click "Save"
+
+**Deleting Users**:
+1. Navigate to "Admin" > "Users"
+2. Find the user and click "Delete"
+3. Confirm the deletion
+
+#### Application Settings
+
+1. Navigate to "Admin" > "Settings"
+2. Configure application-wide settings:
+   - Password policies (minimum length, complexity)
+   - Session timeout configuration
+   - Password expiration policies
+   - Other security settings
+3. Click "Save Settings"
+
+#### Viewing Logs
+
+1. Navigate to "Admin" > "Logs"
+2. Browse the log entries
+3. Use filters to narrow down results if needed
+
+### Developer Guide
+
+#### Setting Up Development Environment
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ReezFX/WOL-Manager.git
+   cd WOL-Manager
+   ```
+
+2. Create a virtual environment:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Initialize the database:
+   ```bash
+   python manage.py init-db
+   python manage.py create-permissions
+   python manage.py create-admin
+   ```
+
+5. Run the development server:
+   ```bash
+   python manage.py run
+   ```
+
+#### Code Organization
+
+The application follows these design principles:
+- **Blueprints** for modular code organization
+- **Factory pattern** for application creation
+- **ORM models** for database abstraction
+- **Separation of concerns** across modules
+
+#### Adding New Features
+
+1. Identify the appropriate blueprint for your feature
+2. Update models if database changes are needed
+3. Implement routes and views
+4. Create or update templates
+5. Add appropriate tests
+6. Update documentation
