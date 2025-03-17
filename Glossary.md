@@ -1,5 +1,3 @@
-# Glossary
-
 This page provides definitions for terms and acronyms used throughout the WOL-Manager documentation.
 
 ## Terms
@@ -20,7 +18,7 @@ This page provides definitions for terms and acronyms used throughout the WOL-Ma
 | Broadcast Address | A network address used to transmit to all devices connected to a network simultaneously |
 | DHCP | Dynamic Host Configuration Protocol, a network management protocol used to dynamically assign IP addresses to devices |
 | Static IP | An IP address that is manually configured for a device rather than assigned by DHCP |
-|
+
 ## Acronyms
 
 | Acronym | Full Form | Description |
@@ -41,7 +39,7 @@ This page provides definitions for terms and acronyms used throughout the WOL-Ma
 | ORM | Object-Relational Mapping | A programming technique for converting data between incompatible type systems in relational databases and object-oriented programming |
 | API | Application Programming Interface | A set of definitions and protocols for building and integrating application software |
 | CRUD | Create, Read, Update, Delete | The four basic operations of persistent storage |
-|
+
 ## Technical Terms
 
 ## WOL-Manager Specific Terms
