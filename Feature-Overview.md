@@ -1,5 +1,3 @@
-## Feature Overview
-
 WOL-Manager includes the following key features:
 
 - **Host Management**
