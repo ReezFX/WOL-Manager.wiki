@@ -5,7 +5,6 @@
 - [[Feature-Overview|Feature Overview]] - Key features and capabilities
 - [[User-Guides|User Guides]] - Instructions for end users, administrators, and developers
 - [[Application-Architecture|Application Architecture]] - High-level architecture overview
-- [[Core-Components|Core Components]] - Details on system components
 - [[Technical-Documentation|Technical Documentation]] - Database schema, authentication, and implementation details
 - [[Deployment|Deployment]] - Setup and deployment instructions
 - [[Troubleshooting|Troubleshooting]] - Common issues and solutions
