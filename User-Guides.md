@@ -29,6 +29,31 @@
 2. Click the "Delete" icon
 3. Confirm the deletion
 
+**Using Public Hosts Feature**:
+
+The Public Hosts feature allows sharing access to specific hosts with users who don't have login credentials to the WOL-Manager system. This is useful for providing temporary or limited access to wake devices without creating user accounts.
+
+*Enabling Public Access (Admin/Authorized Users Only)*:
+1. Navigate to "Hosts" > "Edit Host" for the desired host
+2. Look for the "Public Access" checkbox (only visible to admins or users with 'publish_host' permission)
+3. Check the box to enable public access
+4. Save the changes
+5. A unique, secure token will be automatically generated for the host
+
+*Sharing Public Access Links*:
+1. After enabling public access, view the host details
+2. Find the "Public Access URL" section 
+3. Use the provided URL to share access with others
+4. Recipients can use this link without logging in to view basic host information and wake the device
+
+*Security Considerations*:
+1. Public access links contain a long, random token (32 characters) that is cryptographically secure
+2. The system validates all tokens before processing requests
+3. Only basic host information is displayed on public pages (name, MAC address, description)
+4. Rate limiting is enforced (30 requests per minute) to prevent abuse
+5. All public access attempts are logged with IP addresses for security auditing
+6. You can disable public access at any time by unchecking the "Public Access" option
+
 #### Waking Devices
 
 1. Find the host you want to wake
@@ -142,3 +167,4 @@ The application follows these design principles:
 4. Create or update templates
 5. Add appropriate tests
 6. Update documentation
+
