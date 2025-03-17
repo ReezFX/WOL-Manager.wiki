@@ -1,3 +1,5 @@
+![WOL-DisplayLogo](https://github.com/ReezFX/WOL-Manager/blob/5dc131192718edc4e9b150cde12d1645ce93817f/app/static/img/WOL-Manager-DIsplay.png)
+
 # WOL-Manager Wiki
 
 ## Table of Contents
